@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="XI ZIMI — 免费 AI 视觉研究工具，OBS 虚拟摄像头 + 智能目标识别学术研究平台" />
+  <meta name="keywords" content="XI ZIMI,AI研究,视觉识别,学术研究,免费工具" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="" id="canonicalUrl" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="XI ZIMI · AI 视觉研究工具" />
+  <meta property="og:description" content="免费 AI 视觉研究工具，面向学术研究与技术交流。" />
+  <meta property="og:url" content="" id="ogUrl" />
+  <meta property="og:locale" content="zh_CN" />
+  <title>XI ZIMI · AI 视觉研究工具</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow--1" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow--2" aria-hidden="true"></div>
+
+  <header class="header">
+    <a class="logo" href="#top">
+      <span class="logo__mark">XI</span>
+      <span class="logo__text">ZIMI</span>
+    </a>
+    <nav class="nav">
+      <a href="#features">功能</a>
+      <a href="#workflow">架构</a>
+      <a href="#download">下载</a>
+      <button class="btn btn--ghost btn--sm" id="openChannelsNav">合作渠道</button>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero__badge">AI Vision Research</div>
+      <h1 class="hero__title">
+        <span class="hero__title-main">XI ZIMI</span>
+        <span class="hero__title-sub">视觉检测与拟人化控制 · 学术研究平台</span>
+      </h1>
+      <p class="hero__desc">
+        基于 OBS 虚拟摄像头与智能视觉识别的 AI 研究工具。
+        探索计算机视觉、行为建模与拟人化轨迹算法，面向学术研究与技术交流。
+      </p>
+      <div class="hero__actions">
+        <a class="btn btn--primary" href="#download">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          获取软件
+        </a>
+        <button class="btn btn--outline" id="openChannelsHero">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          合作渠道
+        </button>
+      </div>
+      <div class="hero__stats">
+        <div class="stat">
+          <span class="stat__value">实时</span>
+          <span class="stat__label">视觉识别</span>
+        </div>
+        <div class="stat">
+          <span class="stat__value">60 Hz</span>
+          <span class="stat__label">控制循环</span>
+        </div>
+        <div class="stat">
+          <span class="stat__value">OBS</span>
+          <span class="stat__label">虚拟摄像头</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="features">
+      <div class="section__head">
+        <h2>核心能力</h2>
+        <p>面向 AI 学术研究的模块化视觉分析框架</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+          </div>
+          <h3>OBS 画面采集</h3>
+          <p>通过 OBS 虚拟摄像头获取游戏画面，支持游戏捕获与窗口捕获，分辨率可配置。</p>
+        </article>
+        <article class="card">
+          <div class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="3"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+          </div>
+          <h3>智能目标识别</h3>
+          <p>对画面中的人物目标进行实时识别与定位，支持中心裁剪与置信度调参。</p>
+        </article>
+        <article class="card">
+          <div class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+          </div>
+          <h3>拟人化轨迹</h3>
+          <p>内置防检测算法：增益抖动、噪声注入、缓动曲线与跳帧概率，模拟自然操作行为。</p>
+        </article>
+        <article class="card">
+          <div class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+          </div>
+          <h3>灵活配置</h3>
+          <p>通过 config.py 与环境变量调整检测频率、吸附强度、死区与最大步长等研究参数。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="workflow">
+      <div class="section__head">
+        <h2>技术架构</h2>
+        <p>分析机与游戏机分离部署，适合学术研究场景</p>
+      </div>
+      <div class="workflow">
+        <div class="workflow__step">
+          <span class="workflow__num">01</span>
+          <div>
+            <h4>画面捕获</h4>
+            <p>OBS 启动虚拟摄像头，将游戏画面以标准视频流输出。</p>
+          </div>
+        </div>
+        <div class="workflow__arrow" aria-hidden="true">→</div>
+        <div class="workflow__step">
+          <span class="workflow__num">02</span>
+          <div>
+            <h4>视觉推理</h4>
+            <p>视觉识别引擎对画面进行实时人物检测与目标筛选。</p>
+          </div>
+        </div>
+        <div class="workflow__arrow" aria-hidden="true">→</div>
+        <div class="workflow__step">
+          <span class="workflow__num">03</span>
+          <div>
+            <h4>行为输出</h4>
+            <p>拟人化轨迹算法生成平滑控制信号，用于学术研究验证。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="download">
+      <div class="download-panel">
+        <div class="download-panel__info">
+          <h2>软件下载</h2>
+          <p>基础版免费开放，供 AI 学术研究与技术交流使用。Token 专属版本可通过合作渠道获取。</p>
+          <ul class="download-panel__req">
+            <li>Python 3.11+</li>
+            <li>Windows 10 / 11</li>
+            <li>OBS Studio（虚拟摄像头）</li>
+            <li>NVIDIA GPU 推荐（CUDA 加速）</li>
+          </ul>
+        </div>
+        <div class="download-panel__actions">
+          <a class="btn btn--primary btn--block" id="downloadLink" href="#" target="_blank" rel="noopener">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            下载 XI ZIMI
+          </a>
+          <button class="btn btn--outline btn--block" id="openChannelsDownload">
+            通过合作渠道获取 Token 版
+          </button>
+          <p class="download-panel__hint">下载链接请在 <code>config.js</code> 中配置</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <span class="logo__mark">XI</span> ZIMI
+      </div>
+      <div class="footer__disclaimer">
+        <p>本站为免费 AI 研究工具，Token 专属可通过合作渠道获取。</p>
+        <p>本软件仅供 AI 学术研究，使用者需自行遵守游戏用户协议。</p>
+      </div>
+      <div class="footer__links">
+        <button class="footer__link" id="openChannelsFooter">合作渠道</button>
+        <span class="footer__sep">·</span>
+        <a class="footer__link" href="#download">下载</a>
+      </div>
+      <p class="footer__copy">© 2026 XI ZIMI · AI Vision Research</p>
+    </div>
+  </footer>
+
+  <!-- 合作渠道弹窗 -->
+  <div class="modal" id="channelsModal" aria-hidden="true" role="dialog" aria-labelledby="modalTitle">
+    <div class="modal__backdrop" id="modalBackdrop"></div>
+    <div class="modal__panel">
+      <button class="modal__close" id="modalClose" aria-label="关闭">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+      <h2 class="modal__title" id="modalTitle">合作渠道</h2>
+      <p class="modal__desc">点击下方链接前往合作渠道，获取 Token 专属版本及技术支持。</p>
+      <div class="channels" id="channelsList"></div>
+    </div>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
